@@ -1,0 +1,74 @@
+<html>
+<head>
+  <title>CSS Positioning Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 50px;
+    }
+
+    h2 {
+      color: navy;
+    }
+
+    p {
+      font-size: 16px;
+    }
+
+    div.relative {
+      position: relative;
+      left: 30px;
+      top: -10px;
+      border: 3px solid #734021;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+
+    div.fixed {
+      position: fixed;
+      left: 30px;
+      top: 30px;
+      border: 3px solid #734021;
+      padding: 10px;
+      background-color: white;
+      z-index: 1000;
+    }
+
+    div.absolute {
+      position: absolute;
+      left: 30px;
+      top: 350px;
+      border: 3px solid #734021;
+      padding: 10px;
+    }
+
+    div.static {
+      position: static;
+      left: 30px; /* This will be ignored */
+      border: 3px solid #73AD21;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>CSS Positioning</h2>
+  <p>An element with <strong>position: relative</strong> is offset from its normal position:</p>
+  <div class="relative">This div element has position: relative;</div>
+
+  <p>An element with <strong>position: fixed</strong> stays in the same place even when scrolling:</p>
+  <div class="fixed">This div element has position: fixed;</div>
+
+  <p>An element with <strong>position: absolute</strong> is positioned relative to its nearest positioned ancestor:</p>
+  <div class="absolute">This div element has position: absolute;</div>
+
+  <p>An element with <strong>position: static</strong> follows the normal document flow:</p>
+  <div class="static">This div element has position: static;</div>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
